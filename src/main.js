@@ -404,7 +404,9 @@ export class AIOverview {
             contentBlocks.push({ type: 'codeblock', block });
           } else if (existsVisibly(block.querySelector('blockquote'))) {
             contentBlocks.push({ type: 'blockquote', block });
-          } else if (existsVisibly(block.querySelector('div[style*=block] math'))) {
+          } else if (existsVisibly(block.querySelector(
+            'div[data-xpm-math-type="block"][style*="max-width"][style*="overflow-x"] math'
+          ))) {
             contentBlocks.push({ type: 'mathblock', block });
 
           // priority 5

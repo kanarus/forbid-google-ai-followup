@@ -1,0 +1,14 @@
+{
+  "contentBlockTypes": [
+    "text",
+    "text",
+    "mathblock",
+    "heading",
+    "list",
+    "heading",
+    "list",
+    "text",
+    "text"
+  ],
+  "followupTextHead": "必要であれば、"
+}
